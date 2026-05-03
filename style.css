@@ -1,0 +1,217 @@
+/* --- 1. Reset Dasar & Global --- */
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+    /* Mencegah geser kanan-kiri/zoom out */
+    box-sizing: border-box;
+    transition: background 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+*,
+*:before,
+*:after {
+    box-sizing: inherit;
+}
+
+
+/* Pastikan semua tabel mengikuti layar */
+
+table {
+    width: 100% !important;
+    border-collapse: collapse;
+}
+
+
+/* --- 2. Navigasi Standar --- */
+
+.nav-link {
+    text-decoration: none;
+    color: #000000 !important;
+    font-weight: bold;
+    padding: 10px 20px;
+    transition: 0.3s;
+    display: inline-block;
+    letter-spacing: 1px;
+}
+
+.nav-link:hover {
+    color: #00d2ff !important;
+}
+
+
+/* --- 3. Elemen Konten --- */
+
+.img-frame {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    /* Biarkan proporsional */
+    min-height: 350px;
+    overflow: hidden;
+    border-radius: 15px;
+    border: 5px solid #f8f9fa;
+    transition: 0.3s;
+}
+
+.content-card {
+    background-color: #ffffff;
+    border-radius: 15px;
+    transition: transform 0.4s ease, box-shadow 0.4s ease !important;
+}
+
+.content-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 25px 50px rgba(0, 0, 0, 0.15) !important;
+}
+
+
+/* Gaya Kotak Keahlian (Mode Terang) */
+
+.skill-box {
+    background-color: #e1f5fe;
+    /* Biru muda */
+    border-radius: 8px;
+    padding: 8px 15px;
+    margin: 5px 0;
+    transition: 0.3s;
+    display: block;
+    text-align: center;
+}
+
+.skill-font {
+    color: #0288d1;
+    /* Biru tua */
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+}
+
+
+/* --- 4. Mode Gelap (Dark Theme) --- */
+
+.dark-theme {
+    background-color: #121212 !important;
+}
+
+.dark-theme .content-card,
+.dark-theme .dark-card {
+    background-color: #1e1e1e !important;
+    border: 1px solid #333 !important;
+}
+
+.dark-theme p,
+.dark-theme h1,
+.dark-theme h3,
+.dark-theme font:not(.nav-text) {
+    color: #ffffff !important;
+}
+
+
+/* Ubah Skill Box di Mode Gelap */
+
+.dark-theme .skill-box {
+    background-color: #1a1c1e !important;
+    border: 1px solid #00d2ff;
+}
+
+.dark-theme .skill-font {
+    color: #00d2ff !important;
+}
+
+.dark-theme .img-frame {
+    border: none !important;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+
+/* --- 5. Fix Mobile (Satu Blok Saja) --- */
+
+@media screen and (max-width: 600px) {
+    /* Header: Turunkan teks */
+    .header-cell {
+        padding: 80px 15px 40px 15px !important;
+        height: auto !important;
+    }
+    h1 {
+        font-size: 22px !important;
+        letter-spacing: 3px !important;
+    }
+    /* Navigasi: Paksa Sebaris */
+    .nav-text {
+        display: flex !important;
+        justify-content: center !important;
+        align-items: center !important;
+        gap: 5px !important;
+        padding: 15px 5px !important;
+        width: 100% !important;
+    }
+    .nav-link {
+        font-size: 9px !important;
+        padding: 8px 4px !important;
+        white-space: nowrap;
+    }
+    /* Konten: Tumpuk Vertikal & Full Lebar */
+    .stack-column {
+        display: block !important;
+        width: 100% !important;
+        padding: 10px 20px !important;
+    }
+    table {
+        table-layout: fixed;
+        /* Mencegah tabel melebar keluar layar */
+    }
+    .img-frame {
+        max-width: 100%;
+        height: auto;
+        min-height: auto;
+    }
+}
+
+
+/* --- FIX PAMUNGKAS AGAR TIDAK PERLU ZOOM --- */
+
+@media screen and (max-width: 600px) {
+    /* 1. Paksa wrapper menjadi 100% lebar layar */
+    .main-wrapper {
+        width: 100% !important;
+    }
+    /* 2. INI KUNCINYA: Ubah kolom menjadi baris bertumpuk */
+    .stack-column {
+        display: block !important;
+        /* Membuat kolom turun ke bawah */
+        width: 100% !important;
+        /* Memenuhi lebar layar */
+        box-sizing: border-box;
+        padding: 10px 20px !important;
+    }
+    /* 3. Header agar teks PERSONAL HOMEPAGE turun sedikit */
+    .header-cell {
+        padding-top: 100px !important;
+        padding-bottom: 50px !important;
+    }
+    /* 4. Navigasi agar tetap satu baris tanpa zoom */
+    .nav-text {
+        display: flex !important;
+        flex-wrap: nowrap !important;
+        /* Jangan biarkan menu turun */
+        justify-content: space-around !important;
+        width: 100% !important;
+        padding: 15px 0 !important;
+    }
+    .nav-link {
+        font-size: 9px !important;
+        /* Ukuran font diperkecil agar muat */
+        padding: 5px !important;
+        margin: 0 !important;
+    }
+    /* 5. Gambar agar tidak pecah/lebar sendiri */
+    img {
+        max-width: 100% !important;
+        height: auto !important;
+    }
+}

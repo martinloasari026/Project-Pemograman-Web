@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Contact | Martin Loasari</title>
+    <style>
+        body {
+            /* Latar belakang gradasi gelap yang elegan */
+            background: linear-gradient(135deg, #1a1c1e 0%, #2d3436 100%);
+            min-height: 100vh;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #ffffff;
+        }
+        /* Styling Navigasi Utama */
+        
+        .nav-link {
+            text-decoration: none;
+            font-weight: 700;
+            margin: 0 20px;
+            letter-spacing: 1.5px;
+            transition: 0.3s;
+            text-transform: uppercase;
+            color: #636e72;
+        }
+        
+        .nav-link:hover {
+            color: #00d2ff;
+        }
+        /* Menandai halaman kontak sebagai halaman aktif */
+        
+        .nav-link.active {
+            color: #1a1c1e;
+            border-bottom: 2px solid #00d2ff;
+        }
+        /* Kartu Kontak Utama */
+        
+        .contact-card {
+            transition: 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            background: #ffffff;
+            border-radius: 40px;
+            box-shadow: 0 40px 80px rgba(0, 0, 0, 0.4);
+            overflow: hidden;
+        }
+        
+        .contact-card:hover {
+            transform: translateY(-15px);
+            box-shadow: 0 60px 120px rgba(0, 0, 0, 0.6) !important;
+        }
+        /* Baris Link Sosial Media */
+        
+        .social-link {
+            transition: 0.3s;
+            text-decoration: none;
+            display: block;
+            background: #e1f5fe;
+            /* Biru muda cerah */
+            border-radius: 20px;
+            margin-bottom: 15px;
+            border: 1px solid transparent;
+            padding: 18px 25px;
+        }
+        
+        .social-link:hover {
+            background-color: #ffffff !important;
+            border-color: #00d2ff !important;
+            transform: translateX(10px);
+        }
+        /* Label teks pengganti emoticon */
+        
+        .label-text {
+            font-size: 10px;
+            color: #00d2ff;
+            letter-spacing: 2px;
+            font-weight: 800;
+            text-transform: uppercase;
+        }
+        
+        .info-text {
+            font-size: 14px;
+            color: #0288d1;
+            font-weight: 600;
+        }
+    </style>
+</head>
+
+<body>
+    <table width="100%" border="0" cellpadding="0" cellspacing="0">
+        <tr>
+            <td bgcolor="#1a1c1e" align="center" height="220" style="background: linear-gradient(135deg, #1a1c1e 0%, #2d3436 100%);">
+                <font color="#ffffff">
+                    <h1 style="letter-spacing: 12px; margin: 0; font-weight: 300; font-size: 45px;">LET'S CONNECT</h1>
+                    <div style="width: 60px; height: 2px; background: #00d2ff; margin: 25px auto;"></div>
+                    <p style="text-transform: uppercase; font-size: 11px; letter-spacing: 5px; opacity: 0.7;"></p>
+                </font>
+            </td>
+        </tr>
+
+        <tr bgcolor="#ffffff">
+            <td align="center" height="75" style="border-bottom: 1px solid #eeeeee;">
+                <font size="2">
+                    <a href="index.html" class="nav-link">HOME</a>
+                    <a href="gallery.html" class="nav-link">GALLERY</a>
+                    <a href="blog.html" class="nav-link">BLOG</a>
+                    <a href="contact.html" class="nav-link active">CONTACT</a>
+                </font>
+            </td>
+        </tr>
+
+        <tr>
+            <td align="center" style="padding: 90px 20px;">
+                <table width="550" border="0" cellpadding="0" cellspacing="0" class="contact-card">
+                    <tr>
+                        <td align="center" style="padding: 60px 50px;">
+                            <img src="image/profil.jpeg" alt="Martin Loasari" style="width: 100px; height: 100px; border-radius: 50%; object-fit: cover; border: 3px solid #00d2ff; margin-bottom: 30px; box-shadow: 0 10px 20px rgba(0,0,0,0.2);">
+
+                            <font color="#1a1c1e">
+                                <h2 style="margin: 0; font-size: 34px; font-weight: 800; letter-spacing: -1px;">Hubungi Saya</h2>
+                                <p style="color: #00d2ff; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 4px; margin: 12px 0 50px 0;">Teknik Informatika - UNSRAT</p>
+
+                                <table width="100%" border="0" cellpadding="0" cellspacing="0">
+                                    <tr>
+                                        <td>
+                                            <a href="mailto:martinloasari026@student.unsrat.ac.id" class="social-link">
+                                                <table width="100%" border="0">
+                                                    <tr>
+                                                        <td width="110" class="label-text">EMAIL</td>
+                                                        <td class="info-text">martinloasari026@student.unsrat.ac.id</td>
+                                                    </tr>
+                                                </table>
+                                            </a>
+                                        </td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>
+                                            <a href="https://instagram.com/dloasari_" target="_blank" class="social-link">
+                                                <table width="100%" border="0">
+                                                    <tr>
+                                                        <td width="110" class="label-text">INSTAGRAM</td>
+                                                        <td class="info-text">@dloasari_</td>
+                                                    </tr>
+                                                </table>
+                                            </a>
+                                        </td>
+                                    </tr>
+
+                                    <tr>
+                                        <td>
+                                            <a href="https://wa.me/6281241008016" target="_blank" class="social-link">
+                                                <table width="100%" border="0">
+                                                    <tr>
+                                                        <td width="110" class="label-text">WHATSAPP</td>
+                                                        <td class="info-text">+62 812 4100 8016</td>
+                                                    </tr>
+                                                </table>
+                                            </a>
+                                        </td>
+                                    </tr>
+                                </table>
+
+                                <p style="margin-top: 50px; font-size: 14px; color: #95a5a6; line-height: 1.8; font-style: italic; max-width: 400px;">
+                                    "Saya selalu terbuka untuk diskusi teknologi, proyek kolaborasi, atau sekadar bertukar pengalaman."
+                                </p>
+                            </font>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+
+        <tr>
+            <td bgcolor="#1a1c1e" align="center" height="130" style="border-top: 1px solid #333;">
+                <font color="#5d6364" size="1" style="letter-spacing: 2px;">
+                    &copy; MARTIN LOASARI &bull; TEKNIK INFORMATIKA<br>
+                    <span style="opacity: 0.5; margin-top: 5px; display: block;">UNIVERSITY OF SAM RATULANGI - MANADO</span>
+                </font>
+            </td>
+        </tr>
+    </table>
+</body>
+
+</html>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<table width="100%" border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width: 100%;"></table>

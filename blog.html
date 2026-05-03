@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Viral Volcano News | Martin Loasari</title>
+    <style>
+        body {
+            background: linear-gradient(135deg, #1a1c1e 0%, #2d3436 100%);
+            min-height: 100vh;
+            margin: 0;
+            padding: 0;
+            scroll-behavior: smooth;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        /* Navigasi Link Styling */
+        
+        .nav-link {
+            text-decoration: none;
+            font-weight: 700;
+            margin: 0 20px;
+            letter-spacing: 1.5px;
+            transition: 0.3s;
+            text-transform: uppercase;
+            color: #636e72;
+        }
+        
+        .nav-link:hover {
+            color: #ff4757;
+        }
+        
+        .nav-link.active {
+            color: #1a1c1e;
+            border-bottom: 2px solid #ff4757;
+        }
+        
+        .content-card {
+            border-radius: 30px;
+            box-shadow: 0 40px 80px rgba(0, 0, 0, 0.5);
+            margin-bottom: 80px;
+            overflow: hidden;
+            transition: 0.4s;
+            background: #ffffff;
+        }
+        
+        .jurnal-box {
+            background: #fff5f5;
+            border-left: 5px solid #ff4757;
+            border-radius: 12px;
+            padding: 20px;
+            text-decoration: none;
+            display: block;
+            transition: 0.3s;
+            margin-top: 30px;
+        }
+        
+        .jurnal-box:hover {
+            background: #ffffff;
+            transform: translateX(10px);
+            box-shadow: 0 10px 20px rgba(255, 71, 87, 0.1);
+        }
+        
+        .emergency-tag {
+            background: #ff4757;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 50px;
+            font-size: 10px;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 15px;
+        }
+        
+        .volcano-img-container {
+            width: 100%;
+            height: 450px;
+            overflow: hidden;
+            border-radius: 15px;
+            margin: 25px 0;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+            background-color: #eee;
+        }
+        
+        .volcano-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        /* Update Side Menu agar di Tengah & Menarik */
+        
+        .side-menu {
+            position: sticky;
+            top: 50%;
+            /* Menempatkan di tengah layar secara vertikal */
+            transform: translateY(-50%);
+            text-align: center;
+            /* Teks rata tengah */
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.05);
+            /* Latar belakang tipis */
+            border-radius: 20px;
+            margin-right: 20px;
+        }
+        
+        .side-link {
+            display: block;
+            background: #e1f5fe;
+            /* Warna kartu seperti di gambar keahlian */
+            color: #0288d1;
+            /* Warna teks biru seperti di gambar keahlian */
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: bold;
+            margin-bottom: 15px;
+            padding: 15px;
+            border-radius: 12px;
+            transition: 0.3s;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        .side-link:hover {
+            transform: scale(1.05);
+            background: #ffffff;
+            color: #ff4757;
+        }
+        
+        .btn-back {
+            text-decoration: none;
+            color: #ffffff;
+            font-weight: bold;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            padding: 15px 40px;
+            border-radius: 50px;
+            transition: 0.3s;
+            display: inline-block;
+            margin-top: 20px;
+        }
+        
+        .btn-back:hover {
+            background: #ffffff;
+            color: #1a1c1e;
+        }
+    </style>
+</head>
+
+<body>
+    <table width="100%" border="0" cellpadding="0" cellspacing="0">
+        <tr>
+            <td bgcolor="#1a1c1e" align="center" height="220" style="background: linear-gradient(135deg, #1a1c1e 0%, #2d3436 100%);">
+                <font color="#ffffff">
+                    <h1 style="letter-spacing: 7px; margin: 0; font-weight: 300; font-size: 40px;">VOLCANO OBSERVATION</h1>
+                    <div style="width: 50px; height: 2px; background: #ff4757; margin: 20px auto;"></div>
+                    <p style="text-transform: uppercase; font-size: 11px; letter-spacing: 3px; opacity: 0.8;">Laporan Aktivitas & Analisis Geologi Terkini</p>
+                </font>
+            </td>
+        </tr>
+
+        <tr bgcolor="#ffffff">
+            <td align="center" height="65" style="border-bottom: 1px solid #eeeeee;">
+                <font size="2">
+                    <a href="index.html" class="nav-link">HOME</a>
+                    <a href="gallery.html" class="nav-link">GALLERY</a>
+                    <a href="blog.html" class="nav-link active">BLOG</a>
+                    <a href="contact.html" class="nav-link">CONTACT</a>
+                </font>
+            </td>
+        </tr>
+
+        <tr>
+            <td align="center" style="padding: 80px 20px;">
+
+                <table width="1100" border="0" cellpadding="0" cellspacing="0">
+                    <tr>
+                        <td width="250" valign="top" style="padding-top: 100px;">
+                            <div class="side-menu">
+                                <font color="#ff4757" size="3"><b>TOP STORIES</b></font><br><br>
+                                <a href="#lewotobi" class="side-link">• 01. MT. LEWOTOBI</a>
+                                <a href="#marapi" class="side-link">• 02. MT. MARAPI</a>
+                                <a href="#dukono" class="side-link">• 03. MT. DUKONO</a>
+                            </div>
+                        </td>
+
+                        <td width="850" valign="top">
+                            <table width="100%" border="0" cellpadding="60" cellspacing="0" class="content-card" id="lewotobi">
+                                <tr>
+                                    <td>
+                                        <div class="emergency-tag">AWAS (LEVEL IV)</div><br>
+                                        <small style="color: #ff4757; font-weight: bold; letter-spacing: 2px;">LOG #01 • FLORES, NTT</small>
+                                        <h1 style="font-size: 36px; margin: 15px 0; color: #1a1c1e;">Krisis Erupsi Mt. Lewotobi Laki-laki</h1>
+
+                                        <div class="volcano-img-container">
+                                            <img src="image/lewotobi.jpeg" class="volcano-img" alt="Erupsi Lewotobi">
+                                        </div>
+
+                                        <p align="justify" style="line-height: 1.8; font-size: 16px; color: #636e72;">
+                                            Gunung Lewotobi Laki-laki di Flores telah menunjukkan peningkatan aktivitas vulkanik yang sangat mengkhawatirkan. Letusan besar yang terjadi baru-baru ini mengakibatkan hujan abu vulkanik yang sangat tebal dan evakuasi besar-besaran penduduk di sekitarnya.
+                                        </p>
+
+                                        <a href="https://vsi.esdm.go.id/portalvsi/index.php/gunungapi/data-dasar-gunungapi/491-g-lewotobi-laki-laki" target="_blank" class="jurnal-box">
+                                            <font color="#1a1c1e" size="2"><b>DATA DASAR (PVMBG):</b></font><br>
+                                            <font color="#ff4757" size="4"><i>Profil Sejarah dan Karakteristik Erupsi Lewotobi</i></font>
+                                        </a>
+                                    </td>
+                                </tr>
+                            </table>
+
+                            <table width="100%" border="0" cellpadding="60" cellspacing="0" class="content-card" id="marapi">
+                                <tr>
+                                    <td>
+                                        <div class="emergency-tag">TRENDING TOPIC</div><br>
+                                        <small style="color: #ff4757; font-weight: bold; letter-spacing: 2px;">LOG #02 • SUMATERA BARAT</small>
+                                        <h1 style="font-size: 36px; margin: 15px 0; color: #1a1c1e;">Ancaman Lahar Dingin Mt. Marapi</h1>
+
+                                        <div class="volcano-img-container">
+                                            <img src="image/marapi.jpeg" class="volcano-img" alt="Gunung Marapi">
+                                        </div>
+
+                                        <p align="justify" style="line-height: 1.8; font-size: 16px; color: #636e72;">
+                                            Pasca erupsi eksplosif, ancaman Gunung Marapi kini beralih ke banjir lahar dingin yang dipicu oleh curah hujan tinggi. Sistem pemantauan sensor cuaca kini menjadi prioritas utama.
+                                        </p>
+
+                                        <a href="https://magma.vsi.esdm.go.id/press-release/" target="_blank" class="jurnal-box">
+                                            <font color="#1a1c1e" size="2"><b>PRESS RELEASE (MAGMA):</b></font><br>
+                                            <font color="#ff4757" size="4"><i>Evaluasi Aktivitas & Mitigasi Banjir Lahar Marapi</i></font>
+                                        </a>
+                                    </td>
+                                </tr>
+                            </table>
+
+                            <table width="100%" border="0" cellpadding="60" cellspacing="0" class="content-card" id="dukono">
+                                <tr>
+                                    <td>
+                                        <div class="emergency-tag">AKTIF & VIRAL</div><br>
+                                        <small style="color: #ff4757; font-weight: bold; letter-spacing: 2px;">LOG #03 • HALMAHERA UTARA</small>
+                                        <h1 style="font-size: 36px; margin: 15px 0; color: #1a1c1e;">Dukono: Gunung Api Tanpa Henti</h1>
+
+                                        <div class="volcano-img-container">
+                                            <img src="image/dukono.jpeg" class="volcano-img" alt="Erupsi Gunung Dukono">
+                                        </div>
+
+                                        <p align="justify" style="line-height: 1.8; font-size: 16px; color: #636e72;">
+                                            Gunung Dukono di Halmahera Utara terus mempertahankan statusnya sebagai salah satu gunung api paling aktif di Indonesia dengan fenomena letusan terus-menerus.
+                                        </p>
+
+                                        <a href="https://vsi.esdm.go.id/portalvsi/" target="_blank" class="jurnal-box">
+                                            <font color="#1a1c1e" size="2"><b>DATA DASAR (PVMBG):</b></font><br>
+                                            <font color="#ff4757" size="4"><i>Karakteristik Erupsi Menerus Mt. Dukono</i></font>
+                                        </a>
+                                    </td>
+                                </tr>
+                            </table>
+
+                            <a href="index.html" class="btn-back">&larr; KEMBALI KE HOME</a>
+                        </td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+
+        <tr>
+            <td bgcolor="#1a1c1e" align="center" height="120">
+                <font color="#5d6364" size="1" style="letter-spacing: 2px;">
+                    &copy; MARTIN LOASARI &bull; TEKNIK INFORMATIKA<br>
+                    <span style="opacity: 0.5;">UNIVERSITY OF SAM RATULANGI - MANADO</span>
+                </font>
+            </td>
+        </tr>
+    </table>
+</body>
+
+</html>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<table width="100%" border="0" cellpadding="0" cellspacing="0" style="border-collapse: collapse; width: 100%;"></table>
